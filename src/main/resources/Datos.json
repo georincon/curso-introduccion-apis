@@ -1,0 +1,162 @@
+[
+  {
+    "idProducto": 1,
+    "nombreProducto": "Microfono Blue Yeti",
+    "descripcion": "Color Negro",
+    "precio": 1000.0,
+    "cantidad": 100,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 2,
+    "nombreProducto": "Teclado Mecánico HyperX Alloy FPS",
+    "descripcion": "Switch Red - Español",
+    "precio": 350.0,
+    "cantidad": 50,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 3,
+    "nombreProducto": "Mouse Logitech G502 Hero",
+    "descripcion": "Sensor 25K DPI",
+    "precio": 280.0,
+    "cantidad": 75,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 4,
+    "nombreProducto": "Monitor Samsung 27 pulgadas",
+    "descripcion": "144Hz FHD",
+    "precio": 1200.0,
+    "cantidad": 30,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 5,
+    "nombreProducto": "Audífonos Sony WH-1000XM4",
+    "descripcion": "Cancelación de ruido",
+    "precio": 1500.0,
+    "cantidad": 40,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 6,
+    "nombreProducto": "Webcam Logitech C920",
+    "descripcion": "Full HD 1080p",
+    "precio": 450.0,
+    "cantidad": 60,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 7,
+    "nombreProducto": "Laptop Dell Inspiron 15",
+    "descripcion": "Intel i5, 8GB RAM, 512GB SSD",
+    "precio": 2800.0,
+    "cantidad": 20,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 8,
+    "nombreProducto": "Mousepad SteelSeries QcK Large",
+    "descripcion": "Antideslizante",
+    "precio": 70.0,
+    "cantidad": 150,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 9,
+    "nombreProducto": "Silla Gamer Cougar Armor One",
+    "descripcion": "Reclinable y ergonómica",
+    "precio": 950.0,
+    "cantidad": 25,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 10,
+    "nombreProducto": "Tablet Samsung Galaxy Tab S6 Lite",
+    "descripcion": "64GB, S-Pen incluido",
+    "precio": 1100.0,
+    "cantidad": 35,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 11,
+    "nombreProducto": "Webcam Logitech C920",
+    "descripcion": "Full HD 1080p",
+    "precio": 320.0,
+    "cantidad": 45,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 12,
+    "nombreProducto": "Parlantes Bose Companion 2",
+    "descripcion": "Sonido estéreo",
+    "precio": 510.0,
+    "cantidad": 25,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 13,
+    "nombreProducto": "Tablet Samsung Galaxy Tab A7",
+    "descripcion": "32GB, 10.4 pulgadas",
+    "precio": 900.0,
+    "cantidad": 18,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 14,
+    "nombreProducto": "Impresora HP DeskJet 4155e",
+    "descripcion": "Multifuncional inalámbrica",
+    "precio": 430.0,
+    "cantidad": 22,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 15,
+    "nombreProducto": "Memoria RAM Corsair Vengeance 16GB",
+    "descripcion": "DDR4, 3200MHz",
+    "precio": 270.0,
+    "cantidad": 55,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 16,
+    "nombreProducto": "Fuente de Poder EVGA 650W",
+    "descripcion": "80 Plus Bronze",
+    "precio": 310.0,
+    "cantidad": 35,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 17,
+    "nombreProducto": "Smartwatch Amazfit GTS 3",
+    "descripcion": "Color negro, GPS integrado",
+    "precio": 520.0,
+    "cantidad": 28,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 18,
+    "nombreProducto": "Cámara GoPro HERO 11",
+    "descripcion": "5.3K Ultra HD",
+    "precio": 1600.0,
+    "cantidad": 12,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "idProducto": 19,
+    "nombreProducto": "Consola PlayStation 5",
+    "descripcion": "Versión estándar",
+    "precio": 3100.0,
+    "cantidad": 7,
+    "estadoProducto": "AGOTADO"
+  },
+  {
+    "idProducto": 20,
+    "nombreProducto": "Control Xbox Series X",
+    "descripcion": "Color blanco",
+    "precio": 280.0,
+    "cantidad": 65,
+    "estadoProducto": "DISPONIBLE"
+  }
+]
